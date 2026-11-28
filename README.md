@@ -20,4 +20,9 @@ To check a published copy (Python 3, standard library only):
 The time in a Git commit is set by the author's computer. An independent record of when this page existed is the
 Internet Archive snapshot listed below.
 
-Internet Archive snapshot: (added after publication)
+Internet Archive snapshots (taken right after publication):
+
+- this README at the publishing commit, archived 2026-11-28 11:34:57 UTC:
+  https://web.archive.org/web/20261128113457/https://raw.githubusercontent.com/ShaktiOSindia/indus-p2-rules-fingerprint/c310bb5fbd131141a96f01fb6dabb23317aca549/README.md
+- the repository page, archived 2026-11-28 11:33:34 UTC:
+  https://web.archive.org/web/20261128113334/https://github.com/ShaktiOSindia/indus-p2-rules-fingerprint
